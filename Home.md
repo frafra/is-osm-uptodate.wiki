@@ -1,1 +1,7 @@
-Welcome to the is-osm-uptodate wiki!
+Please refer to https://github.com/frafra/is-osm-uptodate/blob/master/README.md.
+
+Papers:
+- https://opengeospatialdata.springeropen.com/articles/10.1186/s40965-019-0067-x
+
+Related:
+- https://wiki.openstreetmap.org/wiki/Is_OSM_up-to-date
