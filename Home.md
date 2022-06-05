@@ -6,5 +6,8 @@ Papers:
 Related:
 - https://wiki.openstreetmap.org/wiki/Is_OSM_up-to-date
 
+Releases:
+- https://github.com/frafra/is-osm-uptodate/releases)
+
 Misc:
 - Setup without Docker (draft): https://github.com/frafra/is-osm-uptodate/blob/master/docs/INSTALL.md
