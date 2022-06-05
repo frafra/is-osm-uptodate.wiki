@@ -1,3 +1,3 @@
 | :us:/:gb: Survey version 2.2 | :it: Sondaggio versione 2.2 |
 | - | - |
-| Would you like to support the project? Try the [webapp](is-osm-uptodate.frafra.eu/) and fill out the [survey](https://cryptpad.fr/form/#/2/form/view/Gr4n86p9mGOIRG-ynCcSxMrBgxyfrxF4sJBM3k1fhT4/) :smiley: | Vorresti aiutare il progetto? Prova la [webapp](is-osm-uptodate.frafra.eu/) e compila il [questionario](https://cryptpad.fr/form/#/2/form/view/INqQ5CFierPQuNyXpwgKrJ+PvnL6eCkXQ+xFYi7P0Lg/) :smiley: |
+| Would you like to support the project? Try the [webapp](https://is-osm-uptodate.frafra.eu/) and fill out the [survey](https://cryptpad.fr/form/#/2/form/view/Gr4n86p9mGOIRG-ynCcSxMrBgxyfrxF4sJBM3k1fhT4/) :smiley: | Vorresti aiutare il progetto? Prova la [webapp](https://is-osm-uptodate.frafra.eu/) e compila il [questionario](https://cryptpad.fr/form/#/2/form/view/INqQ5CFierPQuNyXpwgKrJ+PvnL6eCkXQ+xFYi7P0Lg/) :smiley: |
