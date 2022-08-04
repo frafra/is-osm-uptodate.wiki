@@ -1,5 +1,8 @@
 Please refer to https://github.com/frafra/is-osm-uptodate/blob/master/README.md.
 
+Thesis:
+- https://github.com/frafra/thesis
+
 Papers:
 - https://opengeospatialdata.springeropen.com/articles/10.1186/s40965-019-0067-x
 
